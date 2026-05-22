@@ -77,9 +77,9 @@ emailjs
     import.meta.env.VITE_EMAILJS_SERVICE,
     import.meta.env.VITE_EMAILJS_TEMPLATE,
     {
-      from_name: formData.name,
-      from_email: formData.email,
-      subject: formData.subject,
+      name: formData.name,
+      email: formData.email,
+      title: formData.subject,
       message: formData.message,
     },
     import.meta.env.VITE_EMAILJS_PUBLIC
